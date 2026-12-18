@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyGuard</string>
+    <string name="accessibility_service_label">StudyGuard 厳格モード監視</string>
+    <string name="accessibility_description">勉強タイマー中に、前面に表示されているアプリの名前(パッケージ名)だけを検知し、許可されていないアプリが開かれたときに StudyGuard へ戻します。また、コインで購入した残り時間の管理にも使います。画面の内容や入力した文字などは読み取らず、外部へも送信しません。</string>
+</resources>
